@@ -17,7 +17,7 @@ PITCH = (
     "165 g of protein in a 1 kg pizza, every gram counted, nothing diet about "
     "it. Cut it in eight, eat it hot, cheese stretching off each slice, watch "
     "it vanish by the opening scene. No shake, no sad salad, just "
-    "pizza that happens to be a protein bomb."
+    "pizza that lands like a protein bomb."
 )
 
 
